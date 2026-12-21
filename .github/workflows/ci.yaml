@@ -39,7 +39,7 @@ jobs:
       - name: Check formatting (air)
         run: air format --check .
 
-      - uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05  # v2.9
+      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a  # v2.9
         with:
           r-version: renv          # R version from renv.lock
           use-public-rspm: true
@@ -146,7 +146,7 @@ jobs:
 
       # renv.lock pins R 4.5.3, so this job installs the newest package
       # versions that work with R 4.2 from DESCRIPTION instead.
-      - uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05  # v2
+      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a  # v2
         with:
           r-version: '4.2'
           use-public-rspm: true
