@@ -111,7 +111,7 @@ jobs:
           _R_CHECK_LIMIT_CORES_: FALSE   # allow more than 2 cores
 
       - name: R CMD check against current CRAN
-        uses: r-lib/actions/check-r-package@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05  # v2.9
+        uses: r-lib/actions/check-r-package@1e03434f9fdf4224c0fdecbfa86c12cc9505979a  # v2.9
         with:
           upload-snapshots: true
           build_args: 'c("--no-manual")'
@@ -155,7 +155,7 @@ jobs:
         with:
           extra-packages: any::rcmdcheck
 
-      - uses: r-lib/actions/check-r-package@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05  # v2.9
+      - uses: r-lib/actions/check-r-package@1e03434f9fdf4224c0fdecbfa86c12cc9505979a  # v2.9
         with:
           build_args: 'c("--no-manual")'
           error-on: '"warning"'
